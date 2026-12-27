@@ -1,0 +1,10 @@
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/matrix_calculator.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_parser.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_basic_operations.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_advanced_operations.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_complex.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_formatter.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_integration.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/edit_cache.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/rebuild_cache.dir

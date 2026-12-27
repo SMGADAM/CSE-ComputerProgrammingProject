@@ -1,0 +1,7 @@
+test_parser 3 0.0444035
+test_basic_operations 2 0.0068326
+test_advanced_operations 3 0.00493223
+test_complex 2 0.0066427
+test_formatter 3 0.00417787
+test_integration 3 0.00483693
+---
