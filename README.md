@@ -363,3 +363,5 @@ Invalid cases include:
 - Singular matrices when inversion is required.
 
 After an error, the program terminates.
+#   C S E 2 3 1 s P r o j e c t  
+ 
