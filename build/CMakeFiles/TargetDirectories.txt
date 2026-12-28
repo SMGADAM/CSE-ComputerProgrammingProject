@@ -2,6 +2,14 @@ C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/matrix_calculator.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_parser.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_basic_operations.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_advanced_operations.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_add_matrices.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_subtract_matrices.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_multiply_matrices.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_power_matrix.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_transpose_matrix.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_determinant.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_inverse_matrix.dir
+C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_divide_matrices.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_complex.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_formatter.dir
 C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/CMakeFiles/test_integration.dir

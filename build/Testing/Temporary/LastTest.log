@@ -1,99 +1,41 @@
-Start testing: Dec 27 18:17 Egypt Standard Time
+Start testing: Dec 28 17:07 Egypt Standard Time
 ----------------------------------------------------------
-1/6 Testing: test_parser
-1/6 Test: test_parser
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_parser.exe"
+4/14 Testing: test_add_matrices
+4/14 Test: test_add_matrices
+Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_add_matrices.exe"
 Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_parser" start time: Dec 27 18:17 Egypt Standard Time
+"test_add_matrices" start time: Dec 28 17:07 Egypt Standard Time
 Output:
 ----------------------------------------------------------
-test_parser: PASS
-<end of output>
-Test time =   0.13 sec
-----------------------------------------------------------
-Test Passed.
-"test_parser" end time: Dec 27 18:17 Egypt Standard Time
-"test_parser" time elapsed: 00:00:00
-----------------------------------------------------------
-
-2/6 Testing: test_basic_operations
-2/6 Test: test_basic_operations
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_basic_operations.exe"
-Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_basic_operations" start time: Dec 27 18:17 Egypt Standard Time
-Output:
-----------------------------------------------------------
-test_basic_operations: PASS
+add real: [6 8;10 12]
+add complex: [3+i]
+test_add_matrices: REAL PASS
+test_add_matrices: COMPLEX PASS
 <end of output>
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"test_basic_operations" end time: Dec 27 18:17 Egypt Standard Time
-"test_basic_operations" time elapsed: 00:00:00
+"test_add_matrices" end time: Dec 28 17:07 Egypt Standard Time
+"test_add_matrices" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/6 Testing: test_advanced_operations
-3/6 Test: test_advanced_operations
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_advanced_operations.exe"
+6/14 Testing: test_multiply_matrices
+6/14 Test: test_multiply_matrices
+Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_multiply_matrices.exe"
 Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_advanced_operations" start time: Dec 27 18:17 Egypt Standard Time
+"test_multiply_matrices" start time: Dec 28 17:07 Egypt Standard Time
 Output:
 ----------------------------------------------------------
-test_advanced_operations: PASS
+multiply real: [58 64;139 154]
+multiply complex: [4+3i]
+test_multiply_matrices: REAL PASS
+test_multiply_matrices: COMPLEX PASS
 <end of output>
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"test_advanced_operations" end time: Dec 27 18:17 Egypt Standard Time
-"test_advanced_operations" time elapsed: 00:00:00
+"test_multiply_matrices" end time: Dec 28 17:07 Egypt Standard Time
+"test_multiply_matrices" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/6 Testing: test_complex
-4/6 Test: test_complex
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_complex.exe"
-Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_complex" start time: Dec 27 18:17 Egypt Standard Time
-Output:
-----------------------------------------------------------
-test_complex: PASS
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"test_complex" end time: Dec 27 18:17 Egypt Standard Time
-"test_complex" time elapsed: 00:00:00
-----------------------------------------------------------
-
-5/6 Testing: test_formatter
-5/6 Test: test_formatter
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_formatter.exe"
-Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_formatter" start time: Dec 27 18:17 Egypt Standard Time
-Output:
-----------------------------------------------------------
-test_formatter: PASS
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"test_formatter" end time: Dec 27 18:17 Egypt Standard Time
-"test_formatter" time elapsed: 00:00:00
-----------------------------------------------------------
-
-6/6 Testing: test_integration
-6/6 Test: test_integration
-Command: "C:/Users/Adam Abdou Mohamed/Desktop/CSE/build/test_integration.exe"
-Directory: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
-"test_integration" start time: Dec 27 18:17 Egypt Standard Time
-Output:
-----------------------------------------------------------
-test_integration: PASS
-<end of output>
-Test time =   0.01 sec
-----------------------------------------------------------
-Test Passed.
-"test_integration" end time: Dec 27 18:17 Egypt Standard Time
-"test_integration" time elapsed: 00:00:00
-----------------------------------------------------------
-
-End testing: Dec 27 18:17 Egypt Standard Time
+End testing: Dec 28 17:07 Egypt Standard Time

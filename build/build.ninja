@@ -299,6 +299,542 @@ build test_advanced_operations.exe: CXX_EXECUTABLE_LINKER__test_advanced_operati
   TARGET_SUPPORT_DIR = CMakeFiles\test_advanced_operations.dir
 
 # =============================================================================
+# Object build statements for EXECUTABLE target test_add_matrices
+
+
+#############################################
+# Order-only phony target for test_add_matrices
+
+build cmake_object_order_depends_target_test_add_matrices: phony || .
+
+build CMakeFiles/test_add_matrices.dir/tests/test_add_matrices.cpp.obj: CXX_COMPILER__test_add_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_add_matrices.cpp || cmake_object_order_depends_target_test_add_matrices
+  DEP_FILE = CMakeFiles\test_add_matrices.dir\tests\test_add_matrices.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_add_matrices.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+build CMakeFiles/test_add_matrices.dir/Matrix.cpp.obj: CXX_COMPILER__test_add_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_add_matrices
+  DEP_FILE = CMakeFiles\test_add_matrices.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_add_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+build CMakeFiles/test_add_matrices.dir/Parser.cpp.obj: CXX_COMPILER__test_add_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_add_matrices
+  DEP_FILE = CMakeFiles\test_add_matrices.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_add_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+build CMakeFiles/test_add_matrices.dir/Operations.cpp.obj: CXX_COMPILER__test_add_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_add_matrices
+  DEP_FILE = CMakeFiles\test_add_matrices.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_add_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+build CMakeFiles/test_add_matrices.dir/Formatter.cpp.obj: CXX_COMPILER__test_add_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_add_matrices
+  DEP_FILE = CMakeFiles\test_add_matrices.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_add_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_add_matrices
+
+
+#############################################
+# Link the executable test_add_matrices.exe
+
+build test_add_matrices.exe: CXX_EXECUTABLE_LINKER__test_add_matrices_ CMakeFiles/test_add_matrices.dir/tests/test_add_matrices.cpp.obj CMakeFiles/test_add_matrices.dir/Matrix.cpp.obj CMakeFiles/test_add_matrices.dir/Parser.cpp.obj CMakeFiles/test_add_matrices.dir/Operations.cpp.obj CMakeFiles/test_add_matrices.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_add_matrices.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_add_matrices.exe
+  TARGET_IMPLIB = libtest_add_matrices.dll.a
+  TARGET_PDB = test_add_matrices.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_add_matrices.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_subtract_matrices
+
+
+#############################################
+# Order-only phony target for test_subtract_matrices
+
+build cmake_object_order_depends_target_test_subtract_matrices: phony || .
+
+build CMakeFiles/test_subtract_matrices.dir/tests/test_subtract_matrices.cpp.obj: CXX_COMPILER__test_subtract_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_subtract_matrices.cpp || cmake_object_order_depends_target_test_subtract_matrices
+  DEP_FILE = CMakeFiles\test_subtract_matrices.dir\tests\test_subtract_matrices.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_subtract_matrices.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+build CMakeFiles/test_subtract_matrices.dir/Matrix.cpp.obj: CXX_COMPILER__test_subtract_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_subtract_matrices
+  DEP_FILE = CMakeFiles\test_subtract_matrices.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_subtract_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+build CMakeFiles/test_subtract_matrices.dir/Parser.cpp.obj: CXX_COMPILER__test_subtract_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_subtract_matrices
+  DEP_FILE = CMakeFiles\test_subtract_matrices.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_subtract_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+build CMakeFiles/test_subtract_matrices.dir/Operations.cpp.obj: CXX_COMPILER__test_subtract_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_subtract_matrices
+  DEP_FILE = CMakeFiles\test_subtract_matrices.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_subtract_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+build CMakeFiles/test_subtract_matrices.dir/Formatter.cpp.obj: CXX_COMPILER__test_subtract_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_subtract_matrices
+  DEP_FILE = CMakeFiles\test_subtract_matrices.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_subtract_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_subtract_matrices
+
+
+#############################################
+# Link the executable test_subtract_matrices.exe
+
+build test_subtract_matrices.exe: CXX_EXECUTABLE_LINKER__test_subtract_matrices_ CMakeFiles/test_subtract_matrices.dir/tests/test_subtract_matrices.cpp.obj CMakeFiles/test_subtract_matrices.dir/Matrix.cpp.obj CMakeFiles/test_subtract_matrices.dir/Parser.cpp.obj CMakeFiles/test_subtract_matrices.dir/Operations.cpp.obj CMakeFiles/test_subtract_matrices.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_subtract_matrices.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_subtract_matrices.exe
+  TARGET_IMPLIB = libtest_subtract_matrices.dll.a
+  TARGET_PDB = test_subtract_matrices.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_subtract_matrices.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_multiply_matrices
+
+
+#############################################
+# Order-only phony target for test_multiply_matrices
+
+build cmake_object_order_depends_target_test_multiply_matrices: phony || .
+
+build CMakeFiles/test_multiply_matrices.dir/tests/test_multiply_matrices.cpp.obj: CXX_COMPILER__test_multiply_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_multiply_matrices.cpp || cmake_object_order_depends_target_test_multiply_matrices
+  DEP_FILE = CMakeFiles\test_multiply_matrices.dir\tests\test_multiply_matrices.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_multiply_matrices.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+build CMakeFiles/test_multiply_matrices.dir/Matrix.cpp.obj: CXX_COMPILER__test_multiply_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_multiply_matrices
+  DEP_FILE = CMakeFiles\test_multiply_matrices.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_multiply_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+build CMakeFiles/test_multiply_matrices.dir/Parser.cpp.obj: CXX_COMPILER__test_multiply_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_multiply_matrices
+  DEP_FILE = CMakeFiles\test_multiply_matrices.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_multiply_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+build CMakeFiles/test_multiply_matrices.dir/Operations.cpp.obj: CXX_COMPILER__test_multiply_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_multiply_matrices
+  DEP_FILE = CMakeFiles\test_multiply_matrices.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_multiply_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+build CMakeFiles/test_multiply_matrices.dir/Formatter.cpp.obj: CXX_COMPILER__test_multiply_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_multiply_matrices
+  DEP_FILE = CMakeFiles\test_multiply_matrices.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_multiply_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_multiply_matrices
+
+
+#############################################
+# Link the executable test_multiply_matrices.exe
+
+build test_multiply_matrices.exe: CXX_EXECUTABLE_LINKER__test_multiply_matrices_ CMakeFiles/test_multiply_matrices.dir/tests/test_multiply_matrices.cpp.obj CMakeFiles/test_multiply_matrices.dir/Matrix.cpp.obj CMakeFiles/test_multiply_matrices.dir/Parser.cpp.obj CMakeFiles/test_multiply_matrices.dir/Operations.cpp.obj CMakeFiles/test_multiply_matrices.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_multiply_matrices.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_multiply_matrices.exe
+  TARGET_IMPLIB = libtest_multiply_matrices.dll.a
+  TARGET_PDB = test_multiply_matrices.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_multiply_matrices.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_power_matrix
+
+
+#############################################
+# Order-only phony target for test_power_matrix
+
+build cmake_object_order_depends_target_test_power_matrix: phony || .
+
+build CMakeFiles/test_power_matrix.dir/tests/test_power_matrix.cpp.obj: CXX_COMPILER__test_power_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_power_matrix.cpp || cmake_object_order_depends_target_test_power_matrix
+  DEP_FILE = CMakeFiles\test_power_matrix.dir\tests\test_power_matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_power_matrix.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+build CMakeFiles/test_power_matrix.dir/Matrix.cpp.obj: CXX_COMPILER__test_power_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_power_matrix
+  DEP_FILE = CMakeFiles\test_power_matrix.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_power_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+build CMakeFiles/test_power_matrix.dir/Parser.cpp.obj: CXX_COMPILER__test_power_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_power_matrix
+  DEP_FILE = CMakeFiles\test_power_matrix.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_power_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+build CMakeFiles/test_power_matrix.dir/Operations.cpp.obj: CXX_COMPILER__test_power_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_power_matrix
+  DEP_FILE = CMakeFiles\test_power_matrix.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_power_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+build CMakeFiles/test_power_matrix.dir/Formatter.cpp.obj: CXX_COMPILER__test_power_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_power_matrix
+  DEP_FILE = CMakeFiles\test_power_matrix.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_power_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_power_matrix
+
+
+#############################################
+# Link the executable test_power_matrix.exe
+
+build test_power_matrix.exe: CXX_EXECUTABLE_LINKER__test_power_matrix_ CMakeFiles/test_power_matrix.dir/tests/test_power_matrix.cpp.obj CMakeFiles/test_power_matrix.dir/Matrix.cpp.obj CMakeFiles/test_power_matrix.dir/Parser.cpp.obj CMakeFiles/test_power_matrix.dir/Operations.cpp.obj CMakeFiles/test_power_matrix.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_power_matrix.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_power_matrix.exe
+  TARGET_IMPLIB = libtest_power_matrix.dll.a
+  TARGET_PDB = test_power_matrix.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_power_matrix.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_transpose_matrix
+
+
+#############################################
+# Order-only phony target for test_transpose_matrix
+
+build cmake_object_order_depends_target_test_transpose_matrix: phony || .
+
+build CMakeFiles/test_transpose_matrix.dir/tests/test_transpose_matrix.cpp.obj: CXX_COMPILER__test_transpose_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_transpose_matrix.cpp || cmake_object_order_depends_target_test_transpose_matrix
+  DEP_FILE = CMakeFiles\test_transpose_matrix.dir\tests\test_transpose_matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_transpose_matrix.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+build CMakeFiles/test_transpose_matrix.dir/Matrix.cpp.obj: CXX_COMPILER__test_transpose_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_transpose_matrix
+  DEP_FILE = CMakeFiles\test_transpose_matrix.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_transpose_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+build CMakeFiles/test_transpose_matrix.dir/Parser.cpp.obj: CXX_COMPILER__test_transpose_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_transpose_matrix
+  DEP_FILE = CMakeFiles\test_transpose_matrix.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_transpose_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+build CMakeFiles/test_transpose_matrix.dir/Operations.cpp.obj: CXX_COMPILER__test_transpose_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_transpose_matrix
+  DEP_FILE = CMakeFiles\test_transpose_matrix.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_transpose_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+build CMakeFiles/test_transpose_matrix.dir/Formatter.cpp.obj: CXX_COMPILER__test_transpose_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_transpose_matrix
+  DEP_FILE = CMakeFiles\test_transpose_matrix.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_transpose_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_transpose_matrix
+
+
+#############################################
+# Link the executable test_transpose_matrix.exe
+
+build test_transpose_matrix.exe: CXX_EXECUTABLE_LINKER__test_transpose_matrix_ CMakeFiles/test_transpose_matrix.dir/tests/test_transpose_matrix.cpp.obj CMakeFiles/test_transpose_matrix.dir/Matrix.cpp.obj CMakeFiles/test_transpose_matrix.dir/Parser.cpp.obj CMakeFiles/test_transpose_matrix.dir/Operations.cpp.obj CMakeFiles/test_transpose_matrix.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_transpose_matrix.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_transpose_matrix.exe
+  TARGET_IMPLIB = libtest_transpose_matrix.dll.a
+  TARGET_PDB = test_transpose_matrix.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_transpose_matrix.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_determinant
+
+
+#############################################
+# Order-only phony target for test_determinant
+
+build cmake_object_order_depends_target_test_determinant: phony || .
+
+build CMakeFiles/test_determinant.dir/tests/test_determinant.cpp.obj: CXX_COMPILER__test_determinant_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_determinant.cpp || cmake_object_order_depends_target_test_determinant
+  DEP_FILE = CMakeFiles\test_determinant.dir\tests\test_determinant.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_determinant.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+build CMakeFiles/test_determinant.dir/Matrix.cpp.obj: CXX_COMPILER__test_determinant_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_determinant
+  DEP_FILE = CMakeFiles\test_determinant.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_determinant.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+build CMakeFiles/test_determinant.dir/Parser.cpp.obj: CXX_COMPILER__test_determinant_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_determinant
+  DEP_FILE = CMakeFiles\test_determinant.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_determinant.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+build CMakeFiles/test_determinant.dir/Operations.cpp.obj: CXX_COMPILER__test_determinant_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_determinant
+  DEP_FILE = CMakeFiles\test_determinant.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_determinant.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+build CMakeFiles/test_determinant.dir/Formatter.cpp.obj: CXX_COMPILER__test_determinant_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_determinant
+  DEP_FILE = CMakeFiles\test_determinant.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_determinant.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_determinant
+
+
+#############################################
+# Link the executable test_determinant.exe
+
+build test_determinant.exe: CXX_EXECUTABLE_LINKER__test_determinant_ CMakeFiles/test_determinant.dir/tests/test_determinant.cpp.obj CMakeFiles/test_determinant.dir/Matrix.cpp.obj CMakeFiles/test_determinant.dir/Parser.cpp.obj CMakeFiles/test_determinant.dir/Operations.cpp.obj CMakeFiles/test_determinant.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_determinant.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_determinant.exe
+  TARGET_IMPLIB = libtest_determinant.dll.a
+  TARGET_PDB = test_determinant.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_determinant.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_inverse_matrix
+
+
+#############################################
+# Order-only phony target for test_inverse_matrix
+
+build cmake_object_order_depends_target_test_inverse_matrix: phony || .
+
+build CMakeFiles/test_inverse_matrix.dir/tests/test_inverse_matrix.cpp.obj: CXX_COMPILER__test_inverse_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_inverse_matrix.cpp || cmake_object_order_depends_target_test_inverse_matrix
+  DEP_FILE = CMakeFiles\test_inverse_matrix.dir\tests\test_inverse_matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_inverse_matrix.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+build CMakeFiles/test_inverse_matrix.dir/Matrix.cpp.obj: CXX_COMPILER__test_inverse_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_inverse_matrix
+  DEP_FILE = CMakeFiles\test_inverse_matrix.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_inverse_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+build CMakeFiles/test_inverse_matrix.dir/Parser.cpp.obj: CXX_COMPILER__test_inverse_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_inverse_matrix
+  DEP_FILE = CMakeFiles\test_inverse_matrix.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_inverse_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+build CMakeFiles/test_inverse_matrix.dir/Operations.cpp.obj: CXX_COMPILER__test_inverse_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_inverse_matrix
+  DEP_FILE = CMakeFiles\test_inverse_matrix.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_inverse_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+build CMakeFiles/test_inverse_matrix.dir/Formatter.cpp.obj: CXX_COMPILER__test_inverse_matrix_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_inverse_matrix
+  DEP_FILE = CMakeFiles\test_inverse_matrix.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_inverse_matrix.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_inverse_matrix
+
+
+#############################################
+# Link the executable test_inverse_matrix.exe
+
+build test_inverse_matrix.exe: CXX_EXECUTABLE_LINKER__test_inverse_matrix_ CMakeFiles/test_inverse_matrix.dir/tests/test_inverse_matrix.cpp.obj CMakeFiles/test_inverse_matrix.dir/Matrix.cpp.obj CMakeFiles/test_inverse_matrix.dir/Parser.cpp.obj CMakeFiles/test_inverse_matrix.dir/Operations.cpp.obj CMakeFiles/test_inverse_matrix.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_inverse_matrix.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_inverse_matrix.exe
+  TARGET_IMPLIB = libtest_inverse_matrix.dll.a
+  TARGET_PDB = test_inverse_matrix.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_inverse_matrix.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_divide_matrices
+
+
+#############################################
+# Order-only phony target for test_divide_matrices
+
+build cmake_object_order_depends_target_test_divide_matrices: phony || .
+
+build CMakeFiles/test_divide_matrices.dir/tests/test_divide_matrices.cpp.obj: CXX_COMPILER__test_divide_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/tests/test_divide_matrices.cpp || cmake_object_order_depends_target_test_divide_matrices
+  DEP_FILE = CMakeFiles\test_divide_matrices.dir\tests\test_divide_matrices.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_divide_matrices.dir\tests
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+build CMakeFiles/test_divide_matrices.dir/Matrix.cpp.obj: CXX_COMPILER__test_divide_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Matrix.cpp || cmake_object_order_depends_target_test_divide_matrices
+  DEP_FILE = CMakeFiles\test_divide_matrices.dir\Matrix.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_divide_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+build CMakeFiles/test_divide_matrices.dir/Parser.cpp.obj: CXX_COMPILER__test_divide_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Parser.cpp || cmake_object_order_depends_target_test_divide_matrices
+  DEP_FILE = CMakeFiles\test_divide_matrices.dir\Parser.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_divide_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+build CMakeFiles/test_divide_matrices.dir/Operations.cpp.obj: CXX_COMPILER__test_divide_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Operations.cpp || cmake_object_order_depends_target_test_divide_matrices
+  DEP_FILE = CMakeFiles\test_divide_matrices.dir\Operations.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_divide_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+build CMakeFiles/test_divide_matrices.dir/Formatter.cpp.obj: CXX_COMPILER__test_divide_matrices_unscanned_ C$:/Users/Adam$ Abdou$ Mohamed/Desktop/CSE/Formatter.cpp || cmake_object_order_depends_target_test_divide_matrices
+  DEP_FILE = CMakeFiles\test_divide_matrices.dir\Formatter.cpp.obj.d
+  FLAGS = -std=c++17
+  INCLUDES = -I"C:/Users/Adam Abdou Mohamed/Desktop/CSE"
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_divide_matrices.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_divide_matrices
+
+
+#############################################
+# Link the executable test_divide_matrices.exe
+
+build test_divide_matrices.exe: CXX_EXECUTABLE_LINKER__test_divide_matrices_ CMakeFiles/test_divide_matrices.dir/tests/test_divide_matrices.cpp.obj CMakeFiles/test_divide_matrices.dir/Matrix.cpp.obj CMakeFiles/test_divide_matrices.dir/Parser.cpp.obj CMakeFiles/test_divide_matrices.dir/Operations.cpp.obj CMakeFiles/test_divide_matrices.dir/Formatter.cpp.obj
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_divide_matrices.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_divide_matrices.exe
+  TARGET_IMPLIB = libtest_divide_matrices.dll.a
+  TARGET_PDB = test_divide_matrices.exe.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles\test_divide_matrices.dir
+
+# =============================================================================
 # Object build statements for EXECUTABLE target test_complex
 
 
@@ -539,17 +1075,33 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build matrix_calculator: phony matrix_calculator.exe
 
+build test_add_matrices: phony test_add_matrices.exe
+
 build test_advanced_operations: phony test_advanced_operations.exe
 
 build test_basic_operations: phony test_basic_operations.exe
 
 build test_complex: phony test_complex.exe
 
+build test_determinant: phony test_determinant.exe
+
+build test_divide_matrices: phony test_divide_matrices.exe
+
 build test_formatter: phony test_formatter.exe
 
 build test_integration: phony test_integration.exe
 
+build test_inverse_matrix: phony test_inverse_matrix.exe
+
+build test_multiply_matrices: phony test_multiply_matrices.exe
+
 build test_parser: phony test_parser.exe
+
+build test_power_matrix: phony test_power_matrix.exe
+
+build test_subtract_matrices: phony test_subtract_matrices.exe
+
+build test_transpose_matrix: phony test_transpose_matrix.exe
 
 # =============================================================================
 # Folder targets.
@@ -559,7 +1111,7 @@ build test_parser: phony test_parser.exe
 #############################################
 # Folder: C:/Users/Adam Abdou Mohamed/Desktop/CSE/build
 
-build all: phony matrix_calculator.exe test_parser.exe test_basic_operations.exe test_advanced_operations.exe test_complex.exe test_formatter.exe test_integration.exe
+build all: phony matrix_calculator.exe test_parser.exe test_basic_operations.exe test_advanced_operations.exe test_add_matrices.exe test_subtract_matrices.exe test_multiply_matrices.exe test_power_matrix.exe test_transpose_matrix.exe test_determinant.exe test_inverse_matrix.exe test_divide_matrices.exe test_complex.exe test_formatter.exe test_integration.exe
 
 # =============================================================================
 # Built-in targets

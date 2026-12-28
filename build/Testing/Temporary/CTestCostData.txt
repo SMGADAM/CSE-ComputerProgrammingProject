@@ -1,7 +1,15 @@
-test_parser 3 0.0444035
-test_basic_operations 2 0.0068326
-test_advanced_operations 3 0.00493223
-test_complex 2 0.0066427
-test_formatter 3 0.00417787
-test_integration 3 0.00483693
+test_parser 5 0.0315278
+test_basic_operations 4 0.0152639
+test_advanced_operations 5 0.0167274
+test_complex 5 0.0139282
+test_formatter 5 0.0136577
+test_integration 5 0.0172807
+test_add_matrices 5 0.00276814
+test_subtract_matrices 5 0.00193162
+test_multiply_matrices 6 0.00207035
+test_power_matrix 4 0.00723895
+test_transpose_matrix 6 0.0031842
+test_determinant 5 0.00279054
+test_inverse_matrix 5 0.00465572
+test_divide_matrices 7 0.00274013
 ---
